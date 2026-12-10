@@ -13,7 +13,7 @@ A dedicated and innovative software engineer with expertise in full-stack develo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Siddique-blue?logo=linkedin)](https://www.linkedin.com/in/ahmed-siddique5r5/)
 [![GitHub](https://img.shields.io/github/followers/realAhmedCodes?label=Follow&style=social)](https://github.com/realAhmedCodes)
-[![Email](https://img.shields.io/badge/Email-ahmedsiddique,se%40gmail.com-red?logo=gmail)](mailto:ahmedsiddique.se@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ahmedsiddique.se%40gmail.com-red?logo=gmail)](mailto:ahmedsiddique.se@gmail.com)
 
 ## 🛠️ Tech Stack:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
